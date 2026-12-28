@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/jre:latest-dev@sha256:d132528ed194f7b277b5d55ede27646124bd48d04ebe3fbb381b902ec1441339
+FROM cgr.dev/chainguard/jre:latest-dev@sha256:0723b4bb69ae5bf18841f85e03eb1cb804c62eacda5662cba8cc8a06d3471f54
 
 ARG VERSION="latest"
 USER root
